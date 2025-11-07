@@ -5,7 +5,7 @@ pool:
   vmImage: 'ubuntu-latest'
 
 variables:
-  dockerNamespace: 'your-dockerhub-username'   # <-- replace this!
+  dockerNamespace: 'rancelinezo'   # <-- docker username!
   dockerRegistryServiceConnection: 'dockerhub-conn'
   tag: '$(Build.BuildId)'
 
